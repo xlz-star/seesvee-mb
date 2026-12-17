@@ -1,0 +1,46 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "xlz-star/delimited"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn encode(Format, Array[String], Int32, (Int32, Int32) -> String) -> Bytes
+
+pub fn parse(Bytes, delimiter? : Char) -> Parsed
+
+pub fn parse_tsv(String) -> Array[Array[String]]
+
+pub fn to_tsv(Int32, Int32, (Int32, Int32) -> String) -> String
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Format {
+  delimiter : Char
+  line_ending : String
+  encoding : String
+  has_bom : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Issue {
+  line : Int32
+  row : Int32?
+  field : Int32?
+  message : String
+}
+
+pub(all) struct Parsed {
+  headers : Array[String]
+  rows : Array[Array[String]]
+  format : Format
+  issues : Array[Issue]
+  issue_count : Int32
+}
+
+// Type aliases
+
+// Traits

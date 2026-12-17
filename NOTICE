@@ -1,0 +1,24 @@
+Seesvee for Moonbow
+
+Based on https://github.com/dctanner/seesvee/tree/8df3c06f
+Copyright (c) 2026 Damien Tanner. The full MIT terms are in LICENSE.
+The interface, table interactions, file handling and tests were adapted for
+MoonBit and Moonbow. The reusable MIT-licensed delimited file codec and
+sheet document model are in delimited/ with their own LICENSE. No Rust
+library or upstream application icon is included.
+
+Licenses for redistribution
+
+Apache License 2.0 (licenses/Apache-2.0)
+  MoonBit Core, moonbitlang/x, xlz-star/moonbow including its chicle,
+  window, moon_cosmic and moon_swash ports
+  moonbit-community/clipboard, unicode-segmentation, unicode-data, piediff
+  moonbitstack/moonmd, moonimage, moonbase, mooncrypt, moondate, moonrgba,
+  moonseed and moonzip
+  Milky2018/css, svg, xml, moon_skrifa, moon_swash, moon_zeno, moon_yazi,
+  windowing and wgpu_mbt. See licenses/css-NOTICE and licenses/svg-NOTICE.
+
+Other license texts in licenses/
+  justjavac/dialog (MIT), bobzhang/codemirror-lang (MIT),
+  moonbit-community/yaml (MIT), Lucide and Feather icons (ISC and MIT),
+  Flutter rendering code (BSD-3-Clause), Wuffs (MIT option).

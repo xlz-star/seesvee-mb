@@ -1,0 +1,22 @@
+import {
+  "moonbitlang/core/encoding/utf8",
+  "moonbitlang/x/fs",
+  "xlz-star/delimited" @csv,
+  "xlz-star/delimited/sheet",
+  "xlz-star/moonbow/icons",
+  "xlz-star/moonbow/kit",
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/text",
+  "xlz-star/moonbow/ui",
+}
+
+import {
+  "xlz-star/moonbow/gpu",
+  "moonbitlang/core/env",
+} for "wbtest"
+
+supported_targets = "native"
+
+options(
+  "native-stub": [ "replace.c" ],
+)

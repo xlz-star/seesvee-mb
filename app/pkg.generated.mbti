@@ -1,0 +1,25 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/seesvee/app"
+
+import {
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+// Values
+pub let background : @scene.Rgba
+
+pub fn open_editor(@ui.Window, @ui.App, String?, (String?) -> String?, (String) -> Answer) -> Unit
+
+// Errors
+
+// Types and methods
+pub(all) enum Answer {
+  Yes
+  No
+  Cancel
+}
+
+// Type aliases
+
+// Traits
