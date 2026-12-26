@@ -15,7 +15,7 @@ Apache License 2.0 (licenses/Apache-2.0)
   moonbit-community/clipboard, unicode-segmentation, unicode-data, piediff
   moonbitstack/moonmd, moonimage, moonbase, mooncrypt, moondate, moonrgba,
   moonseed and moonzip
-  Milky2018/css, svg, xml, moon_skrifa, moon_swash, moon_zeno, moon_yazi,
+  Milky2018/css, svg, xml, moon_accesskit, moon_skrifa, moon_swash, moon_zeno,
   windowing and wgpu_mbt. See licenses/css-NOTICE and licenses/svg-NOTICE.
 
 Other license texts in licenses/

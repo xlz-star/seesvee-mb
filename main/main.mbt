@@ -9,7 +9,7 @@ fn pick(app : @ui.App, suggested : String?) -> String? {
     Cancelled => None
     Unavailable => {
       @dialog.show_error(
-        "The system file picker is unavailable. On Linux, install zenity or kdialog.",
+        "The system file picker is unavailable. On Linux, install zenity.",
         title="Seesvee",
       )
       |> ignore
